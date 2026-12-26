@@ -1,0 +1,279 @@
+{
+  "version": 1,
+  "skills": [
+    {
+      "id": "change-check",
+      "name": "change-check",
+      "description": "提交前检查本次代码改动。用户要自查、复查改动、看看有没有问题时使用。",
+      "title": "改动自查",
+      "summary": "提交前挑出问题和多余改动",
+      "category": "开发",
+      "en": {
+        "title": "Change review",
+        "summary": "Catch problems before you commit",
+        "category": "Development"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzYyZDQ2YiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzFmOGE0MyIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE1IiBmaWxsPSJ1cmwoI2cpIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTMyIDEzbDE3IDd2MTJjMCAxMC03IDE2LTE3IDIwLTEwLTQtMTctMTAtMTctMjBWMjB6TTI0IDMybDYgNiAxMS0xMiIvPjwvZz48L3N2Zz4K",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "f1e97311f574fc6a18870921ea668ca6a5e05dd1c737313c2b88d0bc482b5f8b"
+        }
+      ]
+    },
+    {
+      "id": "commit-message",
+      "name": "commit-message",
+      "description": "根据实际改动写 Git 提交信息和合并请求说明。用户要提交代码、写 commit 或 PR 描述时使用。",
+      "title": "提交说明",
+      "summary": "按改动内容写清楚提交信息",
+      "category": "开发",
+      "en": {
+        "title": "Commit message",
+        "summary": "Describe what actually changed",
+        "category": "Development"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2E5YjRjNCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzRkNWE3MCIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE1IiBmaWxsPSJ1cmwoI2cpIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGNpcmNsZSBjeD0iMzIiIGN5PSIzMiIgcj0iOCIvPjxwYXRoIGQ9Ik0xMiAzMmgxMk00MCAzMmgxMiIvPjwvZz48L3N2Zz4K",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "64066c78586f1f111fa1cbf329907ac9cdbbd6bea09141b6e603aa8c344fe6d1"
+        }
+      ]
+    },
+    {
+      "id": "debug-steps",
+      "name": "debug-steps",
+      "description": "定位程序报错和异常行为。用户说报错了、跑不起来、结果不对、突然坏了时使用。",
+      "title": "排错定位",
+      "summary": "先找到原因，再动手修",
+      "category": "开发",
+      "en": {
+        "title": "Debugging",
+        "summary": "Find the cause before fixing",
+        "category": "Development"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmOGE2YiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2MwMzkyYiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE1IiBmaWxsPSJ1cmwoI2cpIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGNpcmNsZSBjeD0iMjkiIGN5PSIyOSIgcj0iMTQiLz48cGF0aCBkPSJNMzkgMzlsMTIgMTJNMjIgMjloNGwzLTcgNCAxNCAzLTdoMSIvPjwvZz48L3N2Zz4K",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "45cd065a005fe247cf03a1a0e2e37edd68f647b3f01f85abf7ff4470d4f13c7f"
+        }
+      ]
+    },
+    {
+      "id": "doc-summary",
+      "name": "doc-summary",
+      "description": "总结长文档、报告、邮件串或网页。用户要摘要、要点、这篇讲了什么时使用。",
+      "title": "长文摘要",
+      "summary": "几分钟读懂长文档和长邮件",
+      "category": "办公",
+      "en": {
+        "title": "Document summary",
+        "summary": "Get through long documents and emails fast",
+        "category": "Office"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmYzI0YSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2Q5NzgwZiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE1IiBmaWxsPSJ1cmwoI2cpIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTE4IDEzaDIwbDEwIDEwdjI4SDE4ek0zOCAxM3YxMGgxME0yNSAzMWgxNk0yNSAzOGgxNk0yNSA0NWg5Ii8+PC9nPjwvc3ZnPgo=",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "9f17b657b06ae9c884d263cadfe2d667b374558547fb7a02b8e7e37865671e36"
+        }
+      ]
+    },
+    {
+      "id": "email-draft",
+      "name": "email-draft",
+      "description": "起草或回复邮件、正式消息。用户要写邮件、回信、催办、道歉、请假时使用。",
+      "title": "邮件起草",
+      "summary": "写得清楚、得体、不啰嗦",
+      "category": "写作",
+      "en": {
+        "title": "Email drafting",
+        "summary": "Clear, polite and to the point",
+        "category": "Writing"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzdhYTdmZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzViNGJkNiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE1IiBmaWxsPSJ1cmwoI2cpIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHJlY3QgeD0iMTMiIHk9IjE5IiB3aWR0aD0iMzgiIGhlaWdodD0iMjciIHJ4PSI0Ii8+PHBhdGggZD0iTTE0IDIybDE4IDE0IDE4LTE0Ii8+PC9nPjwvc3ZnPgo=",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "7b052bff33e52969a08dcca5ea11269eb6770a0d31e5f6592d67d280756947e0"
+        }
+      ]
+    },
+    {
+      "id": "meeting-notes",
+      "name": "meeting-notes",
+      "description": "把会议记录、录音转写或聊天摘录整理成纪要。用户要写会议纪要、整理讨论结论和待办时使用。",
+      "title": "会议纪要",
+      "summary": "把会议记录整理成结论和待办",
+      "category": "办公",
+      "en": {
+        "title": "Meeting notes",
+        "summary": "Decisions and action items from a meeting",
+        "category": "Office"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmN2ViMCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2MyMzU3YSIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE1IiBmaWxsPSJ1cmwoI2cpIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGNpcmNsZSBjeD0iMjQiIGN5PSIyNSIgcj0iNiIvPjxjaXJjbGUgY3g9IjQzIiBjeT0iMjciIHI9IjUiLz48cGF0aCBkPSJNMTMgNDdjMS0xNSAyMS0xNSAyMiAwTTM4IDM5YzctMiAxMyAyIDEzIDkiLz48L2c+PC9zdmc+Cg==",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e89b2eee78c5f4d8c5a99bedb6b92820de8d64b912daa53b3af406bac9e24095"
+        }
+      ]
+    },
+    {
+      "id": "release-checklist",
+      "name": "release-checklist",
+      "description": "发布版本前的检查清单。用户要发版、打标签、写发布说明时使用。",
+      "title": "发版检查",
+      "summary": "发布前逐项过一遍，不漏标签和说明",
+      "category": "开发",
+      "featured": true,
+      "en": {
+        "title": "Release checklist",
+        "summary": "Check every step before shipping",
+        "category": "Development"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmYTA0ZCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2UwNDU1YiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE1IiBmaWxsPSJ1cmwoI2cpIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTMyIDEzYzkgNiAxMiAxNSA5IDI3SDIzYy0zLTEyIDAtMjEgOS0yN3pNMjMgMzNsLTcgOXY2bDgtNE00MSAzM2w3IDl2NmwtOC00TTI4IDQ2bDQgNyA0LTciLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjI3IiByPSI0Ii8+PC9nPjwvc3ZnPgo=",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "164081b07dd53b7ab522cea6a4361acaf0865b16a3dc5260429ee764565b8057"
+        }
+      ]
+    },
+    {
+      "id": "research-brief",
+      "name": "research-brief",
+      "description": "联网查资料、比较方案。用户要调研、对比选型、查最新情况时使用。",
+      "title": "资料调研",
+      "summary": "多方查证，附来源给出结论",
+      "category": "研究",
+      "en": {
+        "title": "Research brief",
+        "summary": "Cross-checked answers with sources",
+        "category": "Research"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2M1OGJmZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzdiMmZiNSIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE1IiBmaWxsPSJ1cmwoI2cpIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGNpcmNsZSBjeD0iMzIiIGN5PSIzMiIgcj0iMTkiLz48cGF0aCBkPSJNNDEgMjNsLTUgMTMtMTMgNSA1LTEzeiIvPjwvZz48L3N2Zz4K",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "9d0b84f73898f1f153b96da6398f758a373f51efae02a6edcfbb21c6c661a8e9"
+        }
+      ]
+    },
+    {
+      "id": "table-cleanup",
+      "name": "table-cleanup",
+      "description": "清理杂乱的 CSV 或表格数据。用户要整理、去重、统一格式时使用。",
+      "title": "表格清理",
+      "summary": "去重、统一格式，整理杂乱的表格",
+      "category": "数据",
+      "en": {
+        "title": "Table cleanup",
+        "summary": "Deduplicate and normalize messy tables",
+        "category": "Data"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzNmZDZhMCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzBjOGE2YSIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE1IiBmaWxsPSJ1cmwoI2cpIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHJlY3QgeD0iMTQiIHk9IjE3IiB3aWR0aD0iMzYiIGhlaWdodD0iMzAiIHJ4PSI1Ii8+PHBhdGggZD0iTTE0IDI3aDM2TTE0IDM3aDM2TTI5IDI3djIwIi8+PC9nPjwvc3ZnPgo=",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "39fd8a231dc30664780311eb8c3b16d0c0d9d6bd3e094c41bef232456ae7c9ee"
+        }
+      ]
+    },
+    {
+      "id": "translate-polish",
+      "name": "translate-polish",
+      "description": "中英互译和润色。用户要翻译、改得更地道、调整语气时使用。",
+      "title": "翻译润色",
+      "summary": "中英互译，读起来像母语写的",
+      "category": "写作",
+      "en": {
+        "title": "Translate and polish",
+        "summary": "Natural Chinese–English translation",
+        "category": "Writing"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzRmZDFkOSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzE0N2Q5MiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE1IiBmaWxsPSJ1cmwoI2cpIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTEzIDIwaDIyTTI0IDE0djZNMzEgMjBjLTMgMTItMTAgMTktMTggMjNNMTggMjhjMyA3IDggMTEgMTUgMTRNMzUgNTBsOC0yMCA4IDIwTTM4IDQzaDEwIi8+PC9nPjwvc3ZnPgo=",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "ae2fc60e3e4d35b63981d7834f3bf971b0f868ce74f6d876c3cb42d420da077c"
+        }
+      ]
+    },
+    {
+      "id": "weekly-report",
+      "name": "weekly-report",
+      "description": "把零散的工作记录整理成一页周报。用户要写周报、周总结时使用。",
+      "title": "周报整理",
+      "summary": "把零散记录变成一页周报",
+      "category": "办公",
+      "en": {
+        "title": "Weekly report",
+        "summary": "Turn scattered notes into one page",
+        "category": "Office"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzViOGNmZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzMzNDZkMyIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE1IiBmaWxsPSJ1cmwoI2cpIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHJlY3QgeD0iMTgiIHk9IjE0IiB3aWR0aD0iMjgiIGhlaWdodD0iMzYiIHJ4PSI1Ii8+PHBhdGggZD0iTTI1IDI1aDE0TTI1IDMzaDE0TTI1IDQxaDgiLz48L2c+PC9zdmc+Cg==",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "cd1c7ae1699c0737a55a94643dfc65920f11327511a493fa1adf601b97ab012d"
+        }
+      ]
+    }
+  ],
+  "connectors": [
+    {
+      "id": "deepwiki",
+      "name": "DeepWiki",
+      "description": "查询公开 GitHub 仓库的文档与问答。未声明只读工具，添加时需勾选“允许写入”。",
+      "url": "https://mcp.deepwiki.com/mcp",
+      "header": "Authorization",
+      "title": "DeepWiki",
+      "summary": "对公开 GitHub 仓库提问",
+      "category": "开发",
+      "en": {
+        "title": "DeepWiki",
+        "summary": "Ask about public GitHub repositories",
+        "category": "Development",
+        "description": "Ask questions about public GitHub repository docs. It declares no read-only tools, so enable \"Allow writes\" when adding it."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzhhN2JmZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzRhMmZiOCIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE1IiBmaWxsPSJ1cmwoI2cpIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTMyIDIwYy01LTUtMTItNS0xOC0zdjI4YzYtMiAxMy0yIDE4IDMgNS01IDEyLTUgMTgtM1YxN2MtNi0yLTEzLTItMTggM3p2MjgiLz48L2c+PC9zdmc+Cg=="
+    },
+    {
+      "id": "context7",
+      "name": "Context7",
+      "description": "查询各类开发库的最新文档。",
+      "url": "https://mcp.context7.com/mcp",
+      "header": "Authorization",
+      "title": "Context7",
+      "summary": "查开发库的最新文档",
+      "category": "开发",
+      "en": {
+        "title": "Context7",
+        "summary": "Look up current library docs",
+        "category": "Development",
+        "description": "Look up current documentation for development libraries."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzQ1YzRmMCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzE2NjhiOCIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE1IiBmaWxsPSJ1cmwoI2cpIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTMyIDEzbDE5IDEwLTE5IDEwLTE5LTEwek0xMyAzM2wxOSAxMCAxOS0xME0xMyA0MmwxOSAxMCAxOS0xMCIvPjwvZz48L3N2Zz4K"
+    },
+    {
+      "id": "ms-learn",
+      "name": "Microsoft Learn",
+      "description": "搜索和读取微软官方文档。",
+      "url": "https://learn.microsoft.com/api/mcp",
+      "header": "Authorization",
+      "title": "Microsoft Learn",
+      "summary": "搜索微软官方文档",
+      "category": "文档",
+      "en": {
+        "title": "Microsoft Learn",
+        "summary": "Search official Microsoft docs",
+        "category": "Docs",
+        "description": "Search and read official Microsoft documentation."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzZiN2E5MCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzJiMzQ0NSIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE1IiBmaWxsPSJ1cmwoI2cpIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTEwIDI1bDIyLTEwIDIyIDEwLTIyIDEwek0xOSAzMXYxMmM3IDcgMTkgNyAyNiAwVjMxTTU0IDI1djE1Ii8+PC9nPjwvc3ZnPgo="
+    }
+  ]
+}

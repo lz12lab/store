@@ -1,0 +1,16 @@
+{
+  "release-checklist": {"title": "发版检查", "summary": "发布前逐项过一遍，不漏标签和说明", "category": "开发", "featured": true, "en": {"title": "Release checklist", "summary": "Check every step before shipping", "category": "Development"}},
+  "table-cleanup": {"title": "表格清理", "summary": "去重、统一格式，整理杂乱的表格", "category": "数据", "en": {"title": "Table cleanup", "summary": "Deduplicate and normalize messy tables", "category": "Data"}},
+  "weekly-report": {"title": "周报整理", "summary": "把零散记录变成一页周报", "category": "办公", "en": {"title": "Weekly report", "summary": "Turn scattered notes into one page", "category": "Office"}},
+  "deepwiki": {"title": "DeepWiki", "summary": "对公开 GitHub 仓库提问", "category": "开发", "en": {"title": "DeepWiki", "summary": "Ask about public GitHub repositories", "category": "Development", "description": "Ask questions about public GitHub repository docs. It declares no read-only tools, so enable \"Allow writes\" when adding it."}},
+  "context7": {"title": "Context7", "summary": "查开发库的最新文档", "category": "开发", "en": {"title": "Context7", "summary": "Look up current library docs", "category": "Development", "description": "Look up current documentation for development libraries."}},
+  "ms-learn": {"title": "Microsoft Learn", "summary": "搜索微软官方文档", "category": "文档", "en": {"title": "Microsoft Learn", "summary": "Search official Microsoft docs", "category": "Docs", "description": "Search and read official Microsoft documentation."}},
+  "meeting-notes": {"title": "会议纪要", "summary": "把会议记录整理成结论和待办", "category": "办公", "en": {"title": "Meeting notes", "summary": "Decisions and action items from a meeting", "category": "Office"}},
+  "translate-polish": {"title": "翻译润色", "summary": "中英互译，读起来像母语写的", "category": "写作", "en": {"title": "Translate and polish", "summary": "Natural Chinese–English translation", "category": "Writing"}},
+  "doc-summary": {"title": "长文摘要", "summary": "几分钟读懂长文档和长邮件", "category": "办公", "en": {"title": "Document summary", "summary": "Get through long documents and emails fast", "category": "Office"}},
+  "email-draft": {"title": "邮件起草", "summary": "写得清楚、得体、不啰嗦", "category": "写作", "en": {"title": "Email drafting", "summary": "Clear, polite and to the point", "category": "Writing"}},
+  "debug-steps": {"title": "排错定位", "summary": "先找到原因，再动手修", "category": "开发", "en": {"title": "Debugging", "summary": "Find the cause before fixing", "category": "Development"}},
+  "change-check": {"title": "改动自查", "summary": "提交前挑出问题和多余改动", "category": "开发", "en": {"title": "Change review", "summary": "Catch problems before you commit", "category": "Development"}},
+  "commit-message": {"title": "提交说明", "summary": "按改动内容写清楚提交信息", "category": "开发", "en": {"title": "Commit message", "summary": "Describe what actually changed", "category": "Development"}},
+  "research-brief": {"title": "资料调研", "summary": "多方查证，附来源给出结论", "category": "研究", "en": {"title": "Research brief", "summary": "Cross-checked answers with sources", "category": "Research"}}
+}
